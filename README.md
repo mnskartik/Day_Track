@@ -19,16 +19,16 @@ A personal, offline tracker for mobile with two sections, switched from the top 
 There's no server, no account and no dependencies. Everything is stored on your phone (IndexedDB).
 
 
-## Install on iPhone
+## Install on any mobile device
 
-1. Open the link in **Safari**, tap Share, then **Add to Home Screen**.
+1. Open the link in **Safari**/Chrome or any other browser, tap Share, then **Add to Home Screen**.
 2. Always open the app from the Home Screen icon.
 
-## Reminders on iPhone: what to expect
+## Reminders on Mobile: what to expect
 
 - **Add to Calendar** (recommended): this turns a reminder into a repeating iPhone Calendar event with an alert. It goes off even when the app is closed, and it works offline.
 - **In-app alerts:** tap *Turn on in-app alerts* in the Reminders tab. iOS only sends these while the app is open or was used recently.
-  An iPhone web app can't schedule notifications for when it's closed without a paid push server. That's why the Calendar option exists.
+  A mobile web app can't schedule notifications for when it's closed without a paid push server. That's why the Calendar option exists.
 - Tick reminders off in Daily → Today. A reminder that's overdue and not done shows its time in red.
 
 ## Backups
