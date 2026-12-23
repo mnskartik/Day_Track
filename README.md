@@ -1,6 +1,6 @@
 # DayTrack
 
-A personal, offline tracker for iPhone with two sections, switched from the top bar.
+A personal, offline tracker for mobile with two sections, switched from the top bar.
 
 **Gym**
 - **Progress:** log exercises and sets, mark Trained or Rest, and see a summary of today's calories, water, sleep and volume.
